@@ -1,0 +1,3 @@
+display_name: CodeCraft Optimizer
+short_description: Clarify ambiguity, preserve code quality
+default_prompt: Use this skill to handle coding requests with smart clarification, context gathering, and high-quality output even when my prompt is short.
